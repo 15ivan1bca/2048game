@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">2048 Game</string>
+    <string name="score">Punteggio: %1$d</string>
+    <string name="best">Migliore: %1$d</string>
+    <string name="new_game">Nuova Partita</string>
+    <string name="game_over">Fine del Gioco!</string>
+    <string name="you_win">Hai Vinto!</string>
+    <string name="continue_game">Continua</string>
+    <string name="try_again">Riprova</string>
+    <string name="leaderboard">Classifica</string>
+    <string name="your_score">Il Tuo Punteggio: %1$d</string>
+    <string name="no_scores_yet">Nessun punteggio ancora. Gioca per stabilire un record!</string>
+    <string name="rank">Posizione</string>
+    <string name="points">Punti</string>
+    <string name="date">Data</string>
+    <string name="watch_ad_to_continue">Guarda un annuncio per annullare l\'ultima mossa</string>
+    <string name="undo">Annulla</string>
+    <string name="how_to_play">Come Giocare</string>
+    <string name="how_to_play_text">Scorri per muovere le tessere. Quando due tessere con lo stesso numero si toccano, si fondono!\n\nUnisci le tessere per arrivare a 2048!</string>
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">2048 Game</string>
+    <string name="score">Score: %1$d</string>
+    <string name="best">Meilleur: %1$d</string>
+    <string name="new_game">Nouveau Jeu</string>
+    <string name="game_over">Jeu Terminé!</string>
+    <string name="you_win">Vous Avez Gagné!</string>
+    <string name="continue_game">Continuer</string>
+    <string name="try_again">Réessayer</string>
+    <string name="leaderboard">Classement</string>
+    <string name="your_score">Votre Score: %1$d</string>
+    <string name="no_scores_yet">Aucun score pour le moment. Jouez pour établir un record!</string>
+    <string name="rank">Rang</string>
+    <string name="points">Points</string>
+    <string name="date">Date</string>
+    <string name="watch_ad_to_continue">Regardez une annonce pour annuler le dernier mouvement</string>
+    <string name="undo">Annuler</string>
+    <string name="how_to_play">Comment Jouer</string>
+    <string name="how_to_play_text">Glissez pour déplacer les tuiles. Lorsque deux tuiles avec le même numéro se touchent, elles fusionnent!\n\nCombinez les tuiles pour atteindre 2048!</string>
+</resources>

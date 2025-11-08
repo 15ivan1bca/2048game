@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">2048 Game</string>
+    <string name="score">Puntuación: %1$d</string>
+    <string name="best">Mejor: %1$d</string>
+    <string name="new_game">Nuevo Juego</string>
+    <string name="game_over">¡Juego Terminado!</string>
+    <string name="you_win">¡Ganaste!</string>
+    <string name="continue_game">Continuar</string>
+    <string name="try_again">Intentar de Nuevo</string>
+    <string name="leaderboard">Tabla de Posiciones</string>
+    <string name="your_score">Tu Puntuación: %1$d</string>
+    <string name="no_scores_yet">No hay puntuaciones aún. ¡Juega para establecer un récord!</string>
+    <string name="rank">Rango</string>
+    <string name="points">Puntos</string>
+    <string name="date">Fecha</string>
+    <string name="watch_ad_to_continue">Mira un anuncio para deshacer el último movimiento</string>
+    <string name="undo">Deshacer</string>
+    <string name="how_to_play">Cómo Jugar</string>
+    <string name="how_to_play_text">Desliza para mover las fichas. ¡Cuando dos fichas con el mismo número se tocan, se fusionan en una!\n\n¡Únelas para llegar a 2048!</string>
+</resources>

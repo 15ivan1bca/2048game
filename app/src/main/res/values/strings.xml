@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">2048 Game</string>
+    <string name="score">Score: %1$d</string>
+    <string name="best">Best: %1$d</string>
+    <string name="new_game">New Game</string>
+    <string name="game_over">Game Over!</string>
+    <string name="you_win">You Win!</string>
+    <string name="continue_game">Continue</string>
+    <string name="try_again">Try Again</string>
+    <string name="leaderboard">Leaderboard</string>
+    <string name="your_score">Your Score: %1$d</string>
+    <string name="no_scores_yet">No scores yet. Play to set a record!</string>
+    <string name="rank">Rank</string>
+    <string name="points">Points</string>
+    <string name="date">Date</string>
+    <string name="watch_ad_to_continue">Watch ad to undo last move</string>
+    <string name="undo">Undo</string>
+    <string name="how_to_play">How to Play</string>
+    <string name="how_to_play_text">Swipe to move tiles. When two tiles with the same number touch, they merge into one!\n\nJoin the tiles to get to 2048!</string>
+</resources>
